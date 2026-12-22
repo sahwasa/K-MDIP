@@ -283,9 +283,7 @@ $panelWidth : 220px;
 			&:nth-child(#{$i}){background-position-y:($i - 1) * -70px + 15px;}
 		}
 		& > a{display:block;height:100%;padding-top:50px;text-align:center;font-size:11px;color:#fff;letter-spacing:-.05em;word-spacing:-.1em;}
-		&:has(ul){position:relative;
-			&:hover ul{display:block;}
-		}
+		&:hover > ul{display:block;} // :has() 미지원 브라우저(Firefox 120 이하)에서도 서브메뉴가 열리게
 		ul{display:none;position:fixed;top:56px;left:75px;width:220px;height:100%;padding:8px 10px;overflow:hidden; background-color:$bg_gray;border-right:1px solid $border_gray;box-shadow: 2.9px 2.7px 5px 0 rgba(0, 0, 0, 0.2);
 			// &::before{@include down_arrow(8px){transform:scaleX(1.5) rotate(135deg);left:-4px;top:50%;};margin-top:-4px;}
 			a{width:100%;white-space:pre;text-align:left;line-height:26px;font-size:13px;color:#333;padding:9px 10px;border-radius:5px;letter-spacing:-.03em;font-weight:600;}
